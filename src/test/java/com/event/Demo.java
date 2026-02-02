@@ -16,8 +16,8 @@ public class Demo {
         String endpoint = "https://oss-cn-beijing.aliyuncs.com";
         // 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
 //        EnvironmentVariableCredentialsProvider credentialsProvider = CredentialsProviderFactory.newEnvironmentVariableCredentialsProvider();
-        String ACCESS_KEY_ID = "LTAI5tChEir3zYpSU1Na8zhe";
-        String ACCESS_KEY_SECRET = "m7GTDF8sbq1fxPpcUiRvYY2IfJtUMd";
+        String ACCESS_KEY_ID = "";
+        String ACCESS_KEY_SECRET = "";
         CredentialsProvider credentialsProvider = CredentialsProviderFactory.newDefaultCredentialProvider(ACCESS_KEY_ID, ACCESS_KEY_SECRET);
         // 填写Bucket名称，例如examplebucket。
         String bucketName = "big-event-xixioo";
